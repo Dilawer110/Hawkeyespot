@@ -1,0 +1,12 @@
+{
+  "name": "HawkSpot",
+  "description": "Lean PWA for Best-In-Class (BIC) market execution. Field agents capture display photos with automated sync to Google Sheets and Drive.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "PWA",
+    "Google Sheets Integration",
+    "Offline Sync"
+  ]
+}
