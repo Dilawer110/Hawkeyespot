@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# HawkSpot — BIC Execution
 
-# Run and deploy your AI Studio app
+A field-execution web app for collecting and reviewing BIC (brand-in-channels) activity.
 
-This contains everything you need to run your app locally.
+## What is in the project
 
-View your app in AI Studio: https://ai.studio/apps/56be6c8a-9eb9-40a9-8cc8-a000290265e0
+- A mobile-focused HawkSpot interface in `index.html`
+- A Google Apps Script backend in `code.gs`
+- The backend is structured around user and BIC Execution sheets
+- Setup notes in the source describe spreadsheet initialization and web-app deployment
 
-## Run Locally
+## Current progress
 
-**Prerequisites:**  Node.js
+The BIC execution front end and Apps Script endpoints are present, with placeholders for the spreadsheet ID and deployed script URL. Configure those values and deploy the script before expecting submissions to persist. The repository README previously contained only generic AI Studio instructions.
 
+## Setup outline
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Create or select the Google Sheet and set its ID in `code.gs`.
+2. Run `initializeSheets()` once in Apps Script.
+3. Deploy the script as a web app with the access policy appropriate to your organization.
+4. Set the deployed `/exec` URL in `index.html`.
+5. Verify login and submission behavior with test data before live use.
+
+Do not commit production secrets or real user credentials to the repository.
